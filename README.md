@@ -20,3 +20,5 @@ Highlighted underperforming products and regions for improvement
 
 Conclusion:
 The FNP Sales Analysis Dashboard transforms raw sales data into meaningful insights, enabling faster analysis, improved reporting, and better strategic decision-making.
+
+🔗 LinkedIn: www.linkedin.com/in/sakshi-nile
